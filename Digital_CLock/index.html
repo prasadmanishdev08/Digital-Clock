@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Smart Digital Clock</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0ea5e9" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand"><span class="logo">⏰</span><h1>Smart Digital Clock</h1></div>
+    <nav class="controls">
+      <label class="switch"><input type="checkbox" id="formatToggle"><span class="slider"></span><span class="switch-label">24h</span></label>
+      <label class="switch"><input type="checkbox" id="themeToggle"><span class="slider"></span><span class="switch-label">Dark</span></label>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Local Clock -->
+    <section class="hero">
+      <p id="greeting" class="greeting">Good day</p>
+      <h2 id="localTime" class="big-time">--:--:--</h2>
+      <p id="localDate" class="subdued">—</p>
+    </section>
+
+    <!-- Alarm -->
+    <section class="panel alarm-panel">
+      <h3>Alarm</h3>
+      <form id="alarmForm" class="alarm-form">
+        <div class="row"><label>Set time</label><input type="time" id="alarmTime" step="60" required /></div>
+        <div class="row"><label>Label</label><input type="text" id="alarmLabel" /></div>
+        <div class="row inline"><label class="checkbox"><input type="checkbox" id="alarmRepeat"><span>Repeat daily</span></label></div>
+        <div class="actions"><button type="submit" class="btn primary">Set Alarm</button><button type="button" id="clearAlarm" class="btn">Clear</button><span id="alarmStatus" class="status"></span></div>
+      </form>
+    </section>
+
+    <!-- World Clocks -->
+    <section class="panel world-panel">
+      <h3>World Clocks</h3>
+      <form id="worldForm" class="row inline">
+        <select id="citySelect"></select>
+        <button type="submit" class="btn primary">Add City</button>
+      </form>
+      <div id="worldGrid" class="world-grid"></div>
+    </section>
+
+    <!-- Stopwatch -->
+    <section class="panel">
+      <h3>Stopwatch</h3>
+      <div id="stopwatchDisplay" class="big-time">00:00:00.0</div>
+      <div class="actions">
+        <button id="startStopwatch" class="btn primary">Start</button>
+        <button id="stopStopwatch" class="btn">Stop</button>
+        <button id="resetStopwatch" class="btn">Reset</button>
+      </div>
+    </section>
+
+    <!-- Timer -->
+    <section class="panel">
+      <h3>Timer</h3>
+      <div class="row inline">
+        <input type="number" id="timerHours" min="0" placeholder="hh" style="width:4em">
+        <input type="number" id="timerMinutes" min="0" max="59" placeholder="mm" style="width:4em">
+        <input type="number" id="timerSeconds" min="0" max="59" placeholder="ss" style="width:4em">
+      </div>
+      <div id="timerDisplay" class="big-time">00:00:00</div>
+      <div class="actions">
+        <button id="startTimer" class="btn primary">Start</button>
+        <button id="stopTimer" class="btn">Stop</button>
+        <button id="resetTimer" class="btn">Reset</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="app-footer"><small>Built for you — with alarms, world clocks, stopwatch & timer.</small></footer>
+  <script src="script.js" type="module"></script>
+</body>
+</html>

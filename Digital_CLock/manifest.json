@@ -1,0 +1,24 @@
+{
+  "name": "Smart Digital Clock",
+  "short_name": "Clock",
+  "description": "A smart digital clock with alarms, world clocks, themes, and PWA install.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1323",
+  "theme_color": "#0ea5e9",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><circle cx='256' cy='256' r='240' fill='%230ea5e9'/><g stroke='white' stroke-width='32' stroke-linecap='round'><line x1='256' y1='96' x2='256' y2='280'/><line x1='256' y1='256' x2='360' y2='316'/></g></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 1024'><circle cx='512' cy='512' r='480' fill='%230ea5e9'/><g stroke='white' stroke-width='64' stroke-linecap='round'><line x1='512' y1='192' x2='512' y2='560'/><line x1='512' y1='512' x2='720' y2='620'/></g></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
